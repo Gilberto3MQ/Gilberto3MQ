@@ -5,7 +5,7 @@ I'm a computer engineer in Mexico. I work across the whole stack: the database, 
 ### Projects
 
 **ERP for an education company** (private, preparing for production)<br>
-Classes, payments, cash registers and payroll in one system. It installs on a phone, records payments without a connection, and alerts a supervisor right away when a refund needs approval.<br>
+I'm the only developer of the system that will replace the company's Odoo: classes, attendance, payments, point of sale and a student portal. It installs on a phone, records payments without a connection, and alerts a supervisor right away when a refund needs approval. I also moved over the history of 788 students, with 842 of 842 checks matching, and set up the server with encrypted backups and rollback scripts.<br>
 `Django REST Framework` `PostgreSQL` `React` `TypeScript` `Passkeys`
 
 **Openpay payments for WooCommerce** (private, ready for production)<br>
@@ -17,16 +17,45 @@ A tool that reads my car's engine and transmission while it's being driven, to f
 `Python` `CAN bus` `KWP2000`
 
 **Lead follow-up worker** (in production)<br>
-Connects a CRM, WhatsApp and Meta, and only writes to people during business hours.<br>
-`Cloudflare Workers` `D1` `Webhooks`
+Connects the Kommo CRM, WhatsApp and Meta, and limits 26 automatic triggers to business hours. It replaced the company's previous Make scenarios.<br>
+`Cloudflare Workers` `D1` `Webhooks` `Meta Conversions API`
 
 **WhatsApp receipts for Odoo** (in production)<br>
 A 67-line scheduled job that sends each student their receipt.<br>
 `Python` `WhatsApp Cloud API`
 
+**SMOA, academic operations system** (Universidad de Guadalajara, 2022 to 2025)<br>
+A web app that brings professors, students, classrooms and curricula together in one place. I designed and built the sign-in, role-based access, real-time scheduling and automated reports.<br>
+`Python` `Django` `SQL` `JavaScript`
+
+### Experience
+
+**Systems and IT, education company** (current)<br>
+I run the company's systems: the ERP above, Odoo with about 20 automations, a CRM with 57 bots and 64 message templates, and the website, which I rebuilt on WordPress with a custom theme and plugin.
+
+**Software development and QA, Outlier** (freelance)<br>
+React pages, Python bug fixes checked with pytest, and Rust features built from written specifications.
+
+**IT support, Aceves Spirits** (internship)<br>
+Support for four departments, computer and printer maintenance, and help with the network.
+
+**3D LiDAR annotation for autonomous vehicles, Remotasks**<br>
+Labeling, quality control and feedback to other annotators.
+
 ### Tools
 
-**Backend:** Python, Django, PostgreSQL, PHP<br>
-**Frontend:** React, TypeScript, Vite, Tailwind CSS<br>
-**Testing:** pytest, Playwright, Vitest<br>
-**Servers:** Linux, nginx, DigitalOcean
+| Area | What I use |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, SQL, PHP, Rust, Java |
+| **Backend** | Django, Django REST Framework, Celery, PostgreSQL |
+| **Frontend** | React, Vite, Tailwind CSS, TanStack Query, installable web apps (PWA) |
+| **Testing** | pytest, Vitest, Testing Library, Playwright, axe-core |
+| **Security** | Two-factor sign-in, passkeys, Argon2, 3D Secure |
+| **Servers** | Linux, nginx, Gunicorn, DigitalOcean, Cloudflare |
+| **Integrations** | WhatsApp Cloud API, Meta Conversions API, Openpay, Odoo, Kommo |
+
+### Education
+
+**Computer Engineering, Universidad de Guadalajara** (degree awarded)<br>
+Courses: three CCNAv7 networking modules and Python Essentials 1.<br>
+Languages: native Spanish and advanced English.
